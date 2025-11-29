@@ -1,0 +1,1 @@
+Minimal frontend. Replace CONTRACT_ADDRESS in src/App.tsx after deploy. Run `npm install` then `npm start`.
